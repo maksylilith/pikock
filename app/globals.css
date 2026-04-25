@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+	/* Peacock Hill Universal Color System */
+	--color-primary: #6B4FA0; /* Primary Brand Purple */
+	--color-dark-purple: #4A3571; /* Dark Purple (Text/Accents) */
+	--color-bg-cream: #F5F1E8; /* Light Cream/Beige Background */
+	--color-white: #FFFFFF; /* Off-White */
+	--color-muted-gray: #9B8BA8; /* Muted Purple-Gray (Text) */
+	--color-border-gray: #D4CCDA; /* Soft Border Gray */
+	--color-nav-dark: #2C2C2C; /* Dark Gray (Nav) */
+	--color-sidebar-dark: #1F1F1F; /* Sidebar/Card Dark */
+	--color-card-border: #E8DFF5; /* Card Border Lavender */
+	--color-accent-green: #00FF00; /* Accent Green (CTAs ONLY) */
+	--color-card-shadow: 0 4px 16px rgba(107, 79, 160, 0.08); /* Soft purple shadow */
+	--color-hero-bg: #6B4FA0; /* Hero Section Purple */
+	--color-hero-subheading: #E8DFF5; /* Hero Subheading Lavender */
+	--color-dashboard-bg: #1F1F1F; /* Dashboard/App Background */
+	--color-dashboard-card: #2C2C2C; /* Dashboard Card */
+	--color-dashboard-card-border: #404040; /* Dashboard Card Border */
+	--color-dashboard-text: #B0A8B8; /* Dashboard Body Text */
+	--color-primary-soft: #A885D4; /* Softer purple for accents */
+}
+
+@layer base {
+	body {
+		background: var(--color-bg-cream);
+		color: var(--color-dark-purple);
+		font-family: 'Inter', 'Poppins', 'DM Sans', sans-serif;
+	}
+}
+
+.dotted-grid {
+	background-image: radial-gradient(var(--color-border-gray) 1px, transparent 1px);
+	background-size: 20px 20px;
+}
+
+/* Humanity SDK Custom Styling */
+@layer components {
+	/* Loading spinner animation */
+	@keyframes spin-smooth {
+		to {
+			transform: rotate(360deg);
+		}
+	}
+
+	.animate-spin {
+		animation: spin-smooth 1s linear infinite;
+	}
+}
+
+/* Humanity Connect button styling */
+.humanity-connect-button {
+	@apply rounded-full font-bold text-lg px-8 py-4 bg-[var(--color-primary)] hover:bg-[var(--color-dark-purple)] text-white transition-colors;
+}
+
+/* Humanity Provider styling */
+.humanity-provider {
+	@apply bg-black;
+}
